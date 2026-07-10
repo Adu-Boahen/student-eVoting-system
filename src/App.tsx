@@ -530,21 +530,7 @@ export default function App() {
               </form>
             </div>
 
-            {/* Quick ID Picker for Fast Trial Testing */}
-            <div className="bg-slate-100/50 border border-slate-200/50 p-4 rounded-2xl text-center">
-              <span className="text-[10px] uppercase font-bold text-slate-400 tracking-wider block mb-2">Sandbox Quick Testing</span>
-              <div className="flex flex-wrap justify-center gap-1.5">
-                {["0001", "0024", "0150", "0999"].map(testId => (
-                  <button
-                    key={testId}
-                    onClick={() => setStudentId(testId)}
-                    className="p-1 px-2.5 font-mono text-xs bg-white border border-slate-200 text-slate-700 rounded-lg hover:bg-blue-50 hover:border-blue-100 font-bold transition active:scale-95 cursor-pointer"
-                  >
-                    ID: {testId}
-                  </button>
-                ))}
-              </div>
-            </div>
+           
 
             {/* Simulated election information dashboard */}
             <div className="bg-white border border-slate-100 p-5 rounded-2xl shadow-xs flex items-center justify-between text-xs text-slate-500">
